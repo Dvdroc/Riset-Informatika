@@ -1,0 +1,100 @@
+{
+  "A": {
+    "skenario": "A",
+    "param_terbaik": {
+      "ngram": [
+        1,
+        2
+      ],
+      "C": 100,
+      "max_features": null
+    },
+    "macro_f1_validasi": 0.8571009228407136,
+    "waktu_latih_detik": 6.17,
+    "waktu_inferensi_500_teks_detik": 0.0,
+    "waktu_grid_search_detik": 30.7,
+    "uji_asli": {
+      "accuracy": 0.814,
+      "macro_f1": 0.7550385991598773,
+      "weighted_f1": 0.8023124812148537,
+      "f1_per_kelas": {
+        "positive": 0.8557,
+        "neutral": 0.5547,
+        "negative": 0.8546
+      },
+      "precision_per_kelas": {
+        "positive": 0.8706,
+        "neutral": 0.7755,
+        "negative": 0.776
+      },
+      "recall_per_kelas": {
+        "positive": 0.8413,
+        "neutral": 0.4318,
+        "negative": 0.951
+      }
+    },
+    "ci95_macro_f1_uji": [
+      0.7101943434119731,
+      0.7960465729527029
+    ],
+    "E5_subset_informal": {
+      "n_informal": 101,
+      "macro_f1_informal": 0.5800987061491263,
+      "n_lainnya": 399,
+      "macro_f1_lainnya": 0.7547034294354766
+    },
+    "E6_gangguan_sintetis": {
+      "macro_f1": 0.735948815419014,
+      "penurunan_vs_asli": 0.01908978374086323
+    }
+  },
+  "B": {
+    "skenario": "B",
+    "param_terbaik": {
+      "ngram": [
+        1,
+        2
+      ],
+      "C": 100,
+      "max_features": null
+    },
+    "macro_f1_validasi": 0.8595915679580134,
+    "waktu_latih_detik": 5.83,
+    "waktu_inferensi_500_teks_detik": 0.0141,
+    "waktu_grid_search_detik": 28.4,
+    "uji_asli": {
+      "accuracy": 0.836,
+      "macro_f1": 0.779252323123727,
+      "weighted_f1": 0.8259635422844163,
+      "f1_per_kelas": {
+        "positive": 0.8851,
+        "neutral": 0.5816,
+        "negative": 0.8711
+      },
+      "precision_per_kelas": {
+        "positive": 0.9005,
+        "neutral": 0.7736,
+        "negative": 0.7967
+      },
+      "recall_per_kelas": {
+        "positive": 0.8702,
+        "neutral": 0.4659,
+        "negative": 0.9608
+      }
+    },
+    "ci95_macro_f1_uji": [
+      0.7316511203963695,
+      0.8194204466165049
+    ],
+    "E5_subset_informal": {
+      "n_informal": 101,
+      "macro_f1_informal": 0.6332515002727769,
+      "n_lainnya": 399,
+      "macro_f1_lainnya": 0.7708095077395926
+    },
+    "E6_gangguan_sintetis": {
+      "macro_f1": 0.779252323123727,
+      "penurunan_vs_asli": 0.0
+    }
+  }
+}

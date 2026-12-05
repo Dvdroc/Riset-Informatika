@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "model": "indobenchmark/indobert-base-p1",
+    "max_len": 128,
+    "batch_size": 16,
+    "epochs": 4,
+    "lr": 2e-05,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "token_mean": 33.5,
+    "token_p95": 70,
+    "token_max": 108,
+    "truncated_pct": 0.0
+  },
+  "hasil": {
+    "A": [
+      {
+        "seed": 42,
+        "macro_f1_validasi": 0.9128329880542271,
+        "waktu_latih_detik": 269.0,
+        "waktu_inferensi_500_teks_detik": 0.356,
+        "uji_asli": {
+          "accuracy": 0.932,
+          "macro_f1": 0.9141139121318999,
+          "weighted_f1": 0.9304073821746818,
+          "f1_per_kelas": {
+            "positive": 0.9384,
+            "neutral": 0.8447,
+            "negative": 0.9592
+          },
+          "precision_per_kelas": {
+            "positive": 0.9252,
+            "neutral": 0.9315,
+            "negative": 0.939
+          },
+          "recall_per_kelas": {
+            "positive": 0.9519,
+            "neutral": 0.7727,
+            "negative": 0.9804
+          }
+        },
+        "E5": {
+          "n_informal": 101,
+          "macro_f1_informal": 0.8337152505578002,
+          "n_lainnya": 399,
+          "macro_f1_lainnya": 0.9150527633286254
+        },
+        "E6": {
+          "macro_f1": 0.9109238383815478,
+          "penurunan_vs_asli": 0.0031900737503520737
+        }
+      },
+      {
+        "seed": 43,
+        "macro_f1_validasi": 0.914126121827354,
+        "waktu_latih_detik": 282.1,
+        "waktu_inferensi_500_teks_detik": 0.361,
+        "uji_asli": {
+          "accuracy": 0.92,
+          "macro_f1": 0.901320453071505,
+          "weighted_f1": 0.9180177367539929,
+          "f1_per_kelas": {
+            "positive": 0.9257,
+            "neutral": 0.8302,
+            "negative": 0.9481
+          },
+          "precision_per_kelas": {
+            "positive": 0.9234,
+            "neutral": 0.9296,
+            "negative": 0.9136
+          },
+          "recall_per_kelas": {
+            "positive": 0.9279,
+            "neutral": 0.75,
+            "negative": 0.9853
+          }
+        },
+        "E5": {
+          "n_informal": 101,
+          "macro_f1_informal": 0.90296770639675,
+          "n_lainnya": 399,
+          "macro_f1_lainnya": 0.8979402762842253
+        },
+        "E6": {
+          "macro_f1": 0.889024350628047,
+          "penurunan_vs_asli": 0.012296102443458024
+        }
+      },
+      {
+        "seed": 44,
+        "macro_f1_validasi": 0.9094825952862741,
+        "waktu_latih_detik": 277.6,
+        "waktu_inferensi_500_teks_detik": 0.356,
+        "uji_asli": {
+          "accuracy": 0.916,
+          "macro_f1": 0.8938996849461701,
+          "weighted_f1": 0.9136248111409263,
+          "f1_per_kelas": {
+            "positive": 0.9301,
+            "neutral": 0.8101,
+            "negative": 0.9415
+          },
+          "precision_per_kelas": {
+            "positive": 0.9324,
+            "neutral": 0.9143,
+            "negative": 0.9013
+          },
+          "recall_per_kelas": {
+            "positive": 0.9279,
+            "neutral": 0.7273,
+            "negative": 0.9853
+          }
+        },
+        "E5": {
+          "n_informal": 101,
+          "macro_f1_informal": 0.8267823258335593,
+          "n_lainnya": 399,
+          "macro_f1_lainnya": 0.8939471204640208
+        },
+        "E6": {
+          "macro_f1": 0.8873362489016694,
+          "penurunan_vs_asli": 0.0065634360445007145
+        }
+      }
+    ],
+    "B": [
+      {
+        "seed": 42,
+        "macro_f1_validasi": 0.9093556067909413,
+        "waktu_latih_detik": 282.3,
+        "waktu_inferensi_500_teks_detik": 0.362,
+        "uji_asli": {
+          "accuracy": 0.916,
+          "macro_f1": 0.8916232458941691,
+          "weighted_f1": 0.9131285859955403,
+          "f1_per_kelas": {
+            "positive": 0.9227,
+            "neutral": 0.8,
+            "negative": 0.9522
+          },
+          "precision_per_kelas": {
+            "positive": 0.8995,
+            "neutral": 0.9254,
+            "negative": 0.9299
+          },
+          "recall_per_kelas": {
+            "positive": 0.9471,
+            "neutral": 0.7045,
+            "negative": 0.9755
+          }
+        },
+        "E5": {
+          "n_informal": 101,
+          "macro_f1_informal": 0.8688219992567818,
+          "n_lainnya": 399,
+          "macro_f1_lainnya": 0.8867903739522173
+        },
+        "E6": {
+          "macro_f1": 0.8916232458941691,
+          "penurunan_vs_asli": 0.0
+        }
+      },
+      {
+        "seed": 43,
+        "macro_f1_validasi": 0.9128069010824621,
+        "waktu_latih_detik": 288.0,
+        "waktu_inferensi_500_teks_detik": 0.373,
+        "uji_asli": {
+          "accuracy": 0.918,
+          "macro_f1": 0.8925896390808671,
+          "weighted_f1": 0.9144703880914408,
+          "f1_per_kelas": {
+            "positive": 0.9426,
+            "neutral": 0.8,
+            "negative": 0.9352
+          },
+          "precision_per_kelas": {
+            "positive": 0.9381,
+            "neutral": 0.9677,
+            "negative": 0.886
+          },
+          "recall_per_kelas": {
+            "positive": 0.9471,
+            "neutral": 0.6818,
+            "negative": 0.9902
+          }
+        },
+        "E5": {
+          "n_informal": 101,
+          "macro_f1_informal": 0.9729950900163667,
+          "n_lainnya": 399,
+          "macro_f1_lainnya": 0.8866067877565063
+        },
+        "E6": {
+          "macro_f1": 0.8925896390808671,
+          "penurunan_vs_asli": 0.0
+        }
+      },
+      {
+        "seed": 44,
+        "macro_f1_validasi": 0.917900725188484,
+        "waktu_latih_detik": 325.0,
+        "waktu_inferensi_500_teks_detik": 0.491,
+        "uji_asli": {
+          "accuracy": 0.914,
+          "macro_f1": 0.88992067404652,
+          "weighted_f1": 0.9110738313987363,
+          "f1_per_kelas": {
+            "positive": 0.9264,
+            "neutral": 0.8,
+            "negative": 0.9434
+          },
+          "precision_per_kelas": {
+            "positive": 0.9155,
+            "neutral": 0.9254,
+            "negative": 0.9091
+          },
+          "recall_per_kelas": {
+            "positive": 0.9375,
+            "neutral": 0.7045,
+            "negative": 0.9804
+          }
+        },
+        "E5": {
+          "n_informal": 101,
+          "macro_f1_informal": 0.8688219992567818,
+          "n_lainnya": 399,
+          "macro_f1_lainnya": 0.8846435218995091
+        },
+        "E6": {
+          "macro_f1": 0.88992067404652,
+          "penurunan_vs_asli": 0.0
+        }
+      }
+    ]
+  }
+}

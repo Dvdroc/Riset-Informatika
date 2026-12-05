@@ -1,0 +1,216 @@
+{
+  "A": {
+    "skenario": "A",
+    "param_terbaik": {
+      "ngram": [
+        1,
+        2
+      ],
+      "C": 100,
+      "max_features": null
+    },
+    "macro_f1_validasi": 0.8571009228407136,
+    "waktu_latih_detik": 6.57,
+    "waktu_inferensi_500_teks_detik": 0.0165,
+    "waktu_grid_search_detik": 32.4,
+    "uji_asli": {
+      "accuracy": 0.814,
+      "macro_f1": 0.7550385991598773,
+      "weighted_f1": 0.8023124812148537,
+      "f1_per_kelas": {
+        "positive": 0.8557,
+        "neutral": 0.5547,
+        "negative": 0.8546
+      },
+      "precision_per_kelas": {
+        "positive": 0.8706,
+        "neutral": 0.7755,
+        "negative": 0.776
+      },
+      "recall_per_kelas": {
+        "positive": 0.8413,
+        "neutral": 0.4318,
+        "negative": 0.951
+      }
+    },
+    "ci95_macro_f1_uji": [
+      0.7101943434119731,
+      0.7960465729527029
+    ],
+    "E5_subset_informal": {
+      "n_informal": 101,
+      "macro_f1_informal": 0.5800987061491263,
+      "n_lainnya": 399,
+      "macro_f1_lainnya": 0.7547034294354766
+    },
+    "E6_gangguan_sintetis": {
+      "macro_f1": 0.735948815419014,
+      "penurunan_vs_asli": 0.01908978374086323
+    }
+  },
+  "B": {
+    "skenario": "B",
+    "param_terbaik": {
+      "ngram": [
+        1,
+        2
+      ],
+      "C": 100,
+      "max_features": null
+    },
+    "macro_f1_validasi": 0.8595915679580134,
+    "waktu_latih_detik": 7.15,
+    "waktu_inferensi_500_teks_detik": 0.0017,
+    "waktu_grid_search_detik": 36.0,
+    "uji_asli": {
+      "accuracy": 0.836,
+      "macro_f1": 0.779252323123727,
+      "weighted_f1": 0.8259635422844163,
+      "f1_per_kelas": {
+        "positive": 0.8851,
+        "neutral": 0.5816,
+        "negative": 0.8711
+      },
+      "precision_per_kelas": {
+        "positive": 0.9005,
+        "neutral": 0.7736,
+        "negative": 0.7967
+      },
+      "recall_per_kelas": {
+        "positive": 0.8702,
+        "neutral": 0.4659,
+        "negative": 0.9608
+      }
+    },
+    "ci95_macro_f1_uji": [
+      0.7316511203963695,
+      0.8194204466165049
+    ],
+    "E5_subset_informal": {
+      "n_informal": 101,
+      "macro_f1_informal": 0.6332515002727769,
+      "n_lainnya": 399,
+      "macro_f1_lainnya": 0.7708095077395926
+    },
+    "E6_gangguan_sintetis": {
+      "macro_f1": 0.779252323123727,
+      "penurunan_vs_asli": 0.0
+    }
+  },
+  "B_norm": {
+    "skenario": "B_norm",
+    "param_terbaik": {
+      "ngram": [
+        1,
+        2
+      ],
+      "C": 10,
+      "max_features": null
+    },
+    "macro_f1_validasi": 0.8539147427269903,
+    "waktu_latih_detik": 1.65,
+    "waktu_inferensi_500_teks_detik": 0.0134,
+    "waktu_grid_search_detik": 30.8,
+    "uji_asli": {
+      "accuracy": 0.818,
+      "macro_f1": 0.7527168879651255,
+      "weighted_f1": 0.8044880213132201,
+      "f1_per_kelas": {
+        "positive": 0.862,
+        "neutral": 0.5333,
+        "negative": 0.8628
+      },
+      "precision_per_kelas": {
+        "positive": 0.8683,
+        "neutral": 0.766,
+        "negative": 0.7863
+      },
+      "recall_per_kelas": {
+        "positive": 0.8558,
+        "neutral": 0.4091,
+        "negative": 0.9559
+      }
+    },
+    "ci95_macro_f1_uji": [
+      0.70802408947314,
+      0.7940731524313369
+    ],
+    "E5_subset_informal": {
+      "n_informal": 101,
+      "macro_f1_informal": 0.6000600060006,
+      "n_lainnya": 399,
+      "macro_f1_lainnya": 0.7477293320404282
+    },
+    "E6_gangguan_sintetis": {
+      "macro_f1": 0.7527168879651255,
+      "penurunan_vs_asli": 0.0
+    }
+  },
+  "B_stop": {
+    "skenario": "B_stop",
+    "param_terbaik": {
+      "ngram": [
+        1,
+        2
+      ],
+      "C": 100,
+      "max_features": null
+    },
+    "macro_f1_validasi": 0.8611940042430805,
+    "waktu_latih_detik": 5.94,
+    "waktu_inferensi_500_teks_detik": 0.0157,
+    "waktu_grid_search_detik": 28.9,
+    "uji_asli": {
+      "accuracy": 0.828,
+      "macro_f1": 0.773023493703345,
+      "weighted_f1": 0.8182513630698841,
+      "f1_per_kelas": {
+        "positive": 0.8741,
+        "neutral": 0.5816,
+        "negative": 0.8634
+      },
+      "precision_per_kelas": {
+        "positive": 0.8985,
+        "neutral": 0.7736,
+        "negative": 0.784
+      },
+      "recall_per_kelas": {
+        "positive": 0.851,
+        "neutral": 0.4659,
+        "negative": 0.9608
+      }
+    },
+    "ci95_macro_f1_uji": [
+      0.7267189698926807,
+      0.8130476228221671
+    ],
+    "E5_subset_informal": {
+      "n_informal": 101,
+      "macro_f1_informal": 0.6127891156462585,
+      "n_lainnya": 399,
+      "macro_f1_lainnya": 0.7686237153898657
+    },
+    "E6_gangguan_sintetis": {
+      "macro_f1": 0.7410495578127639,
+      "penurunan_vs_asli": 0.03197393589058106
+    }
+  },
+  "mcnemar_A_vs_B": {
+    "b": 13,
+    "c": 24,
+    "chi2": 2.7027027027027026,
+    "p": 0.10017829422626792
+  },
+  "mcnemar_A_vs_B_norm": {
+    "b": 2,
+    "c": 4,
+    "chi2": 0.16666666666666666,
+    "p": 0.6830913983096086
+  },
+  "mcnemar_A_vs_B_stop": {
+    "b": 14,
+    "c": 21,
+    "chi2": 1.0285714285714285,
+    "p": 0.310494434317232
+  }
+}
