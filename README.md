@@ -29,4 +29,4 @@ AI digunakan sebagai alat bantu penyusunan ide dan penulisan, bukan sebagai peng
 
 Penyusunan akhir proposal; penyempurnaan powerpoint; eksekusi eksperimen; validasi referensi dikerjakan manual oleh penulis.
 
-Dokumen pernyataan: [`UTS/01-Proposal-Penelitian/Pernyataan-Penggunaan-AI.pdf`](UTS/01-Proposal-Penelitian/Pernyataan-Penggunaan-AI.pdf).
+Dokumen pernyataan: [`UAS/Pernyataan-Penggunaan-AI.pdf`](UAS/Pernyataan-Penggunaan-AI.pdf).

@@ -17,6 +17,7 @@ Paket ini berisi eksperimen, naskah final, validasi referensi, dan presentasi un
 | `Presentasi/Presentasi-UAS-Sentimen-SmSA.pdf` | Preview PDF presentasi. |
 | `Presentasi/assets/` | Lima grafik: distribusi kelas, perbandingan SVM, IndoBERT, per kelas, dan E5. |
 | `Dataset-Final/` | Tidak dipakai. Dataset diunduh langsung saat eksperimen dari repo IndoNLP. |
+| `Pernyataan-Penggunaan-AI.pdf` | Pernyataan penggunaan AI (Claude, DeepSeek, ChatGPT) untuk penyusunan karya. |
 
 ## Hasil Utama
 
