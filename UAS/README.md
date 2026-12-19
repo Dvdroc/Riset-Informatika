@@ -13,7 +13,7 @@ Paket ini berisi eksperimen, naskah final, validasi referensi, dan presentasi un
 | `Draft-Paper/Risdfor-final.docx` | Naskah final 7 halaman, 55 paragraf, 3 tabel. Salinan dari `C:\Users\Mochamad David Nur R\Downloads\Risdfor.docx`. |
 | `Draft-Paper/Risdfor-final.pdf` | Preview PDF naskah final. |
 | `Draft-Paper/validasi-referensi.md` | Laporan validasi 16 referensi, status DOI/URL, dan koreksi metadata. |
-| `Presentasi/Presentasi-UAS-Sentimen-SmSA.pptx` | Presentasi final 13 slide, 16:9, dengan speaker notes. |
+| `Presentasi/Presentasi-UAS-Sentimen-SmSA.pptx` | Presentasi final 15 slide, 16:9, dengan speaker notes dan slide Research Gap. |
 | `Presentasi/Presentasi-UAS-Sentimen-SmSA.pdf` | Preview PDF presentasi. |
 | `Presentasi/assets/` | Lima grafik: distribusi kelas, perbandingan SVM, IndoBERT, per kelas, dan E5. |
 | `Dataset-Final/` | Tidak dipakai. Dataset diunduh langsung saat eksperimen dari repo IndoNLP. |
